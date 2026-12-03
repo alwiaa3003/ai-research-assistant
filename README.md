@@ -1,5 +1,7 @@
 # AI Research Assistant (LLM-powered)
 
+**Live demo:** https://ai-research-assistant-tan.vercel.app
+
 A natural-language assistant that answers questions about a stock, grounded in
 fundamentals and news through retrieval-augmented generation (RAG).
 
